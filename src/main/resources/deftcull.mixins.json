@@ -1,0 +1,23 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.deft.deftcull.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "deftcull.refmap.json",
+  "mixins": [
+    "ChunkSectionAccessor",
+    "PalettedContainerAccessor",
+    "NoiseChunkGeneratorMixin"
+  ],
+  "client": [
+    "ParticleManagerMixin",
+    "TileEntityRendererDispatcherMixin",
+    "EntityRendererManagerMixin",
+    "BlockFaceMixin",
+    "ClientWorldMixin",
+    "LivingRendererMixin",
+    "MinecraftMixin",
+    "WorldRendererMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}

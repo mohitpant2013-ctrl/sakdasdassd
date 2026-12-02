@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="GPL-3.0-or-later"
+
+[[mods]]
+modId="deftcull"
+version="${file.jarVersion}"
+displayName="DeftCull"
+authors="deft; Noisium idea: Steveplays28; MoreCulling: FxMorin"
+description='''
+Client-side FPS booster for Forge 1.16.5 (Java 8). Pure Forge events, no Mixins, no core-mod patches: works next to OptiFine.
+Culls hidden / distant entities, trims useless overlays, and tunes OptiFine's hidden fast options.
+Noisium-style fast chunk generation (needs MixinBootstrap in mods folder).
+'''
+
+[[dependencies.deftcull]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.deftcull]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="CLIENT"
