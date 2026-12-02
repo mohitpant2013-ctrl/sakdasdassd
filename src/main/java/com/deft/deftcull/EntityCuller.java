@@ -63,7 +63,7 @@ public final class EntityCuller {
         if (p == null || w == null || ent == p || ent == mc.getCameraEntity()) return false;
         if (ent instanceof PlayerEntity && !DeftConfig.cullPlayers) return false;
         if (ent instanceof EnderDragonEntity || ent instanceof WitherEntity) return false;
-        if (ent.isPassenger() || ent.isVehicle() || ent.isCurrentlyGlowing()) return false;
+        if (ent.isPassenger() || ent.isVehicle() || ent.isGlowing()) return false;
 
         double d2 = ent.distanceToSqr(p);
         double always = DeftConfig.alwaysRadius;
