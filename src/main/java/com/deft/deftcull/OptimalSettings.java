@@ -29,10 +29,9 @@ public final class OptimalSettings {
             o.entityDistanceScaling = Math.min(o.entityDistanceScaling, 0.75F);
 
             if (DeftConfig.tuneOptiFine()) {
-                boolean of = setOf(o, "ofFastRender", true);
-                setOf(o, "ofFastMath", true);
+                boolean of = setOf(o, "ofFastMath", true);
                 setOf(o, "ofSmartAnimations", true);
-                setOf(o, "ofRenderRegions", true);
+                // Render Regions / Fast Render are NOT forced: they need newer GL and can crash old Intel iGPUs
                 setOf(o, "ofSmoothFps", false);
                 setOf(o, "ofChunkUpdates", 1);
                 setOf(o, "ofChunkUpdatesDynamic", false);
